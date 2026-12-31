@@ -1,4 +1,4 @@
-# ACCOUNT_LINES_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+# RIPPLESTATE_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/ledger-data/ledger-object-types/ripplestate
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: lines_balance, limit_field, peer_field, quality_in, quality_out, freeze_peer
+Cases: balance_field, low_limit, high_limit, flags_field, low_node, high_node
